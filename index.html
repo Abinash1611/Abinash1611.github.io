@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abinash Portfolio</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<style>
+    body {
+        margin:0;
+        font-family: Poppins, sans-serif;
+        background: linear-gradient(135deg, #1e3c72, #ff7e5f, #43cea2, #185a9d);
+        background-size: 400% 400%;
+        animation: gradientBG 12s ease infinite;
+        color:#fff;
+    }
+
+    @keyframes gradientBG {
+        0% {background-position: 0% 50%;}
+        50% {background-position: 100% 50%;}
+        100% {background-position: 0% 50%;}
+    }
+
+    .container {
+        max-width: 900px;
+        margin: 60px auto;
+        background: rgba(255,255,255,0.12);
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 35px rgba(0,0,0,0.45);
+        backdrop-filter: blur(12px);
+    }
+    
+    .profile-img {
+    transition: 0.3s ease;
+    box-shadow:0 6px 15px rgba(0,0,0,0.5);
+}
+
+.profile-img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px rgba(255,255,255,0.9);
+}
+
+
+    .profile-img {
+        width:160px;
+        height:160px;
+        border-radius:50%;
+        border:5px solid white;
+        object-fit:cover;
+        box-shadow:0 6px 15px rgba(0,0,0,0.5);
+        margin-bottom:15px;
+    }
+
+    h1 { font-size: 38px; margin: 10px 0; 
+     padding:8px 14px;
+        border-radius:20px;
+        margin:6px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);}
+    .h1:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+        background: #fafafa; }
+    h2 { margin-top: 35px; }
+    p { font-size: 15px; line-height:2.5; }
+
+    .section {
+        background: rgba(0,0,0,0.35);
+        padding: 25px;
+        border-radius:12px;
+        margin-top: 20px;
+        box-shadow:0 5px 14px rgba(0,0,0,0.45);
+    }
+
+    .list-box ul { padding-left: 18px; }
+    .list-box ul { line-height: 2.5;}
+    .list-box li { margin-bottom: 6px; }
+    .list-box li { line-height: 2.5;}
+
+    .skill-badge {
+        display:inline-block;
+        background:#23e4ca;
+        color:#1e3c72;
+        padding:8px 14px;
+        border-radius:20px;
+        margin:6px;
+        font-weight:600;
+        box-shadow:0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .resume-btn {
+        display:inline-block;
+        padding:12px 22px;
+        background:#fff;
+        color:#1e3c72;
+        border-radius:10px;
+        text-decoration:none;
+        font-weight:bold;
+        margin-top:15px;
+        box-shadow:0 4px 12px rgba(0,0,0,0.4);
+        
+    }
+
+    .social-icons a {
+        margin: 0 10px;
+        font-size: 28px;
+        color: white;
+        text-decoration:none;
+        filter: drop-shadow(0 3px 5px rgba(0,0,0,0.5));
+        
+    }
+    .nanpa-social {
+        margin-top: 30px;
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        font-family: 'Poppins', sans-serif;
+    }
+    .nanpa-social a {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        font-size: 16px;
+        border-radius: 14px;
+        background: #ffffff;
+        color: #333;
+        text-decoration: none;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+        transition: 0.25s ease-in-out;
+        border: 1px solid #f0f0f0;
+    }
+     .nanpa-social a i {
+        font-size: 18px;
+    }
+
+    .nanpa-social a:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+        background: #fafafa;
+    }
+.resume-btn:hover {
+    transform: scale(1.12) translateY(-2px);
+    box-shadow: 0 8px 30px rgba(190,190,190,1.95);
+    
+}
+.tick-list {
+    list-style: none;   /* removes the dot */
+    padding-left: 0;    /* aligns items properly */
+}
+
+.tick-list li::before {
+    content: "✔";       /* your tick icon */
+    color: white;     /* same green as your heading */
+    margin-right: 8px;
+    font-weight: 100;
+}
+
+    /* Scroll Animation */
+    .reveal { opacity:0; transform:translateY(40px); transition:0.8s ease; }
+    .reveal.active { opacity:1; transform:translateY(0); }
+</style>
+</head>
+
+<body>
+
+<div class="container reveal">
+    <div style="text-align:center;">
+        <img src="profile.jpg" class="profile-img">
+        <h1>M. ABINASH</h1>
+        <p>SCM • PPC • SAP–MES Support Engineer</p>
+
+       <a class="resume-btn" href="resume.pdf" download>📄 Download Resume</a>
+
+   <div class="nanpa-social">
+    <a href="https://www.linkedin.com/in/YOUR-ID" target="_blank">
+        <i class="fa-brands fa-linkedin"></i> LinkedIn
+    </a>
+      <a href="mailto:m.abinash0904@gmail.com">
+        <i class="fa-solid fa-envelope"></i> Email
+      </a>
+         <a href="tel:+917358927894">
+        <i class="fa-solid fa-phone"></i> Phone
+    </a>
+</div>
+
+    </div>
+
+    <div class="section reveal">
+        <h2>About Me</h2>
+        <p>I am a production Planning Control, SAP, MES support engineer executive with hands-on experience in HP FATP, SMT, MES (Zestfloor), SAP order management, CTB analysis and daily production reporting. Skilled in coordinating production flow, monitoring material shortages (CPU, SSD, RAM), and supporting on-floor execution. Strong analytical mindset with proficiency in Excel and data handling. Excellent communication and teamwork skills gained through leading academic and operational activities.
+        </p>
+    </div>
+    <div class="section reveal">
+       <h2>Education</h2>
+        <div class="list-box">
+        <ul>
+            <h3 style="color: rgb(123, 238, 200);">Graduation (2021-2025)</h3>
+            <li>Qualification:  B.E - Computer Science and Engineering </li>
+            <li>College      :  Karaikudi Institute of Technology and Karaikudi Institute of Management. Sivaganga</li>
+            <h3 style="color: rgb(123, 238, 200);">Schooling (2019-2021)</h3>
+            <li>N.S.M.V.P.S. Hr.Sec.School, Devakottai.</li>
+            <li>Class X   –  78.6 %</li>
+            <li>Class XII – 86.58 %</li>
+        </ul>
+        </div>
+        </div>
+
+    <div class="section reveal">
+        <h2>Experience</h2>
+        <div class="list-box">
+            <h3 style="color: rgb(123, 238, 200);">Dixon Technologies [ Padget ] (2025 – Present)</h3>
+            <ul>
+                <li>SAP Order Management, WO handling & Ref Doc corrections</li>
+                <li>MES job order creation, posting (Zestfloor)</li>
+                <li>CTB tracking, shortage follow-up & FATP reporting</li>
+                <li>Daily coordination with FATP, SMT, Warehouse & HP teams</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section reveal">
+        <h2>Skills</h2>
+        <span class="skill-badge">SAP</span>
+        <span class="skill-badge">MES (Zestfloor)</span>
+        <span class="skill-badge">Excel</span>
+        <span class="skill-badge">Web Development</span>
+        <span class="skill-badge">CTB Handling</span>
+        <span class="skill-badge">Troubleshooting</span>
+        <span class="skill-badge">Problem Solving</span>
+        <span class="skill-badge">Team Coordination</span>
+    </div>
+
+    <div class="section reveal">
+        <h2>Strengths</h2>
+        <div class="list-box">
+        <ul>
+            <li>Quick learner & problem solver</li>
+            <li>Strong communication & teamwork</li>
+            <li>Fast troubleshooting capability</li>
+            <li>Process improvement mindset</li>
+            <li>Adaptability</li>
+        </ul>
+        </div>
+    </div>
+    <div class="section reveal">
+    <h2>Project</h2>
+    <div class="list-box">
+        <p> <h3 style="color: rgb(123, 238, 200);">AI Based Real Time Online Fraud Detection System</h3> 
+<li> project "AI Based Real Time Online Fraud Detection System" aims to enhance the security and reliability of digital payment transactions, particularly for UPI (Unified Payments Interface), by safeguarding users from fraudulent activities.</li>
+<li>Leveraging Advanced Technologies: The system employs advanced machine learning algorithms, artificial intelligence, and data analytics to analyze transaction patterns and detect anomalies that indicate potential fraud. </li>
+<li>Robust System Development: It seeks to develop a robust system capable of identifying and mitigating various types of UPI fraud, such as phishing, identity theft, and unauthorized transactions.</li>
+</p>
+</div>
+</div>
+    <div class="section reveal">
+        <h2>Languages</h2>
+        <ul>
+            <li>Tamil </li>
+            <li>English </li>
+        </ul>
+    </div>
+
+    <div class="section reveal">
+    <h2>Personal Details</h2>
+    <div class="list-box">
+        <li>Gender    : Male</li>
+        <li>D.O.B     : 16/11/2002</li>
+        <li>Location  : Ramanathapuram, Tamil Nadu, India</li>
+        <li>Mobile Num: 7358927894</li>
+
+        <li>Email     : 
+            <a href="mailto:m.abinash0904@gmail.com" style="color: #62c6f5;">
+                m.abinash0904@gmail.com
+            </a>
+        </li>
+    </div>
+</div>
+    <div class="section reveal">
+        <h2>Intership</h2>
+        <ul class="tick-list">
+    <h3 style="color: rgb(123, 238, 200);">Phoenix Softech | March 2025 - April 2025 </h3>
+    <li>Artificial Intelligence</li>
+
+    <h3 style="color: rgb(123, 238, 200);">Imbed software | November 2024 - December 2024 </h3>
+    <li>Web Development</li>
+    <li>E-commerce Website</li>
+</ul>
+    </div>
+
+    <div class="section reveal">
+        <h2>Certifications</h2>
+        <ul>
+            <li>Web Development</li>
+            <li>SAP Basic Training</li>
+            <li>Excel, MS Office & Data Reporting</li>
+        </ul>
+    </div>
+
+</div>
+
+<script>
+    function revealOnScroll(){
+        let elements=document.querySelectorAll('.reveal');
+        for(let i=0;i<elements.length;i++){
+            let windowHeight=window.innerHeight;
+            let top=elements[i].getBoundingClientRect().top;
+            if(top < windowHeight - 100){
+                elements[i].classList.add('active');
+            }
+        }
+    }
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+</script>
+
+</body>
+</html>
